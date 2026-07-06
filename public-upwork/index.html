@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mahmoud Radwan</title>
+    <meta
+      name="description"
+      content="Mahmoud Radwan, social media manager, social specialist, and content writer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/portfolio.css" />
+  </head>
+  <body>
+    <main class="portfolio-page" aria-labelledby="portfolio-title">
+      <section class="portfolio-shell">
+        <section class="hero-mark" aria-label="Mahmoud Radwan portfolio landing mark">
+        <div class="wordmark" id="portfolio-title">
+          <span>Mahmoud</span>
+          <span>Radwan</span>
+        </div>
+
+        <svg
+          class="orbit"
+          viewBox="0 0 1220 560"
+          role="img"
+          aria-label="Shooting star trajectory crossing the Mahmoud Radwan wordmark"
+        >
+          <defs>
+            <path
+              id="shooting-star-route"
+              d="M 76 416 C 258 242 526 138 952 108"
+            />
+            <linearGradient id="trajectory-fade" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#f4f1ea" stop-opacity="0" />
+              <stop offset="38%" stop-color="#f4f1ea" stop-opacity=".2" />
+              <stop offset="82%" stop-color="#f4f1ea" stop-opacity=".92" />
+              <stop offset="100%" stop-color="#f4f1ea" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path class="star-trajectory star-trajectory-shadow" d="M 746 128 C 812 114 888 106 952 108" />
+          <path class="star-trajectory" d="M 746 128 C 812 114 888 106 952 108" />
+          <path class="orbit-route" d="M 76 416 C 258 242 526 138 952 108" />
+          <g class="shooting-star">
+            <path class="star-tail" d="M -180 0 C -128 -18 -62 -18 -10 0" />
+            <polygon
+              class="star-core"
+              points="0,-46 13,-13 48,-9 20,12 28,48 0,27 -28,48 -20,12 -48,-9 -13,-13"
+            />
+            <animateMotion
+              dur="1250ms"
+              begin="0s"
+              fill="freeze"
+              rotate="auto"
+              keyTimes="0;1"
+              keySplines=".16 .84 .22 1"
+              calcMode="spline"
+            >
+              <mpath href="#shooting-star-route" />
+            </animateMotion>
+          </g>
+        </svg>
+        </section>
+
+        <p class="role-line" aria-label="Portfolio disciplines">
+        <span>Content creator</span>
+        <i aria-hidden="true"></i>
+        <span>Social strategist</span>
+        <i aria-hidden="true"></i>
+        <span>Copywriter</span>
+        </p>
+
+        <section class="material-row" aria-label="Portfolio disciplines">
+        <a
+          class="material-study"
+          data-material-card
+          href="/about"
+          aria-label="Open the About Me section"
+        >
+          <div class="three-stage" data-three-scene="chrome" aria-label="Chrome Three.js material study"></div>
+          <span>01 / About</span>
+        </a>
+
+        <a
+          class="material-study"
+          data-material-card
+          href="/strategy-content"
+          aria-label="Open Strategy and Content work"
+        >
+          <div class="three-stage" data-three-scene="emerald" aria-label="Green diamond Three.js material study"></div>
+          <span>02 / Strategy &amp; Content</span>
+        </a>
+
+        <a
+          class="material-study"
+          data-material-card
+          href="#"
+          data-coming-soon
+          aria-label="Copywriting section (Coming soon)"
+        >
+          <div class="three-stage" data-three-scene="ruby" aria-label="Ruby Three.js material study"></div>
+          <span>03 / Copywriting</span>
+        </a>
+        </section>
+
+        <footer class="site-footer" aria-label="Site footer">
+          <a href="/about">About</a>
+          <a href="/strategy-content">Work</a>
+          <a href="/youtube-arabia">YouTube Arabia</a>
+        </footer>
+      </section>
+
+    </main>
+
+    <script type="module" src="/portfolio.js"></script>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shorts Queue</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Local YouTube Studio Automation</p>
+          <h1>Shorts Queue</h1>
+        </div>
+        <div class="system">
+          <span id="timeZone">Local time</span>
+          <span id="queueCount">0 jobs</span>
+        </div>
+      </header>
+
+      <section class="composer">
+        <div class="dropzone" id="dropzone">
+          <input id="videos" type="file" accept="video/*" multiple />
+          <div>
+            <strong>Choose videos</strong>
+            <span>MP4, MOV, or any video file Chrome can upload</span>
+          </div>
+        </div>
+
+        <div class="defaults">
+          <label>
+            Publish mode
+            <select id="scheduleMode">
+              <option value="youtube">YouTube schedule screen</option>
+              <option value="local">Local timed upload</option>
+            </select>
+          </label>
+          <label>
+            Visibility fallback
+            <select id="privacy">
+              <option value="public">Public</option>
+              <option value="unlisted">Unlisted</option>
+              <option value="private">Private</option>
+            </select>
+          </label>
+          <label>
+            Publish at
+            <input id="publishAt" type="datetime-local" />
+          </label>
+          <label>
+            Made for kids
+            <select id="madeForKids">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </label>
+          <label>
+            Altered content
+            <select id="alteredContent">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </label>
+          <label>
+            Notify subscribers
+            <select id="notifySubscribers">
+              <option value="no">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="selected-header">
+          <h2>Selected Files</h2>
+          <button id="queueButton" type="button" disabled>Add to queue</button>
+        </div>
+        <div id="selectedList" class="selected-list empty">No files selected</div>
+        <p id="formError" class="error" role="alert"></p>
+      </section>
+
+      <section class="queue-area">
+        <div class="queue-panel">
+          <div class="section-title">
+            <h2>Queue</h2>
+            <button id="refreshButton" class="secondary" type="button">Refresh</button>
+          </div>
+          <div id="jobs" class="jobs"></div>
+        </div>
+
+        <aside class="log-panel">
+          <div class="section-title">
+            <h2>Log</h2>
+            <span id="logTitle">No job selected</span>
+          </div>
+          <pre id="logOutput">Select a queued job to view its log.</pre>
+        </aside>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

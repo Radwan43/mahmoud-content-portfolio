@@ -1,0 +1,1546 @@
+{
+  "summary": "Image-first content wall with selected visual samples, video samples, and source-language copy in the detail view.",
+  "principles": [
+    "Visible wall cards show the work first, with no public client/source labels on the tile.",
+    "Multi-image samples open as compact galleries in the detail view.",
+    "Video samples use a play treatment and real playable media when available.",
+    "Copy appears only in available source-language versions, with no invented translations."
+  ],
+  "items": [
+    {
+      "id": "youtube-yoodle-henna-video",
+      "client": "YouTube Arabia",
+      "lane": "Creator / culture",
+      "title": "Henna Creator Yoodle",
+      "format": "Playable vertical video",
+      "year": "2024",
+      "caption": "شهد تغامر بتحدي الحنة مع زوجها، النتيجة مفاجأة 😅 للمزيد من تصاميم الحنة تفقدوا شعارنا على صفحتنا الرئيسية.",
+      "copyAr": "شهد تغامر بتحدي الحنة مع زوجها، النتيجة مفاجأة 😅 للمزيد من تصاميم الحنة تفقدوا شعارنا على صفحتنا الرئيسية.",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/reel/DCoVaI-JjXH/",
+      "image": "content_wall_assets/videos/youtube/DCoVaI-JjXH-poster.jpg",
+      "images": [
+        "content_wall_assets/videos/youtube/DCoVaI-JjXH-poster.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "content_wall_assets/videos/youtube/DCoVaI-JjXH.mp4",
+          "poster": "content_wall_assets/videos/youtube/DCoVaI-JjXH-poster.jpg",
+          "mime": "video/mp4"
+        }
+      ],
+      "tags": [
+        "YouTube Arabia",
+        "Creator / culture",
+        "Video",
+        "Campaigns",
+        "Arabic copy"
+      ],
+      "aspect": "portrait",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s05-myths-facts",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Myths Facts",
+      "format": "Myths vs Facts carousel",
+      "year": "2023",
+      "caption": "Not all eye drops are the same. Let’s clear up common myths about redness relief and reveal the facts behind Lumify.",
+      "copyAr": "العين لا تعلو عن الحاجب! إليكم بعض الحقائق والمعلومات عن لوميفاي لتكونوا أكثر ثقة في التخلص من إحمرار العينين.",
+      "copyEn": "Not all eye drops are the same. Let’s clear up common myths about redness relief and reveal the facts behind Lumify.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s05-myths-facts.jpg",
+      "images": [
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/01-google-shape-229-p28.png",
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/02-google-shape-230-p28.png",
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/03-google-shape-231-p28.png",
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/04-google-shape-232-p28.png",
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/05-google-shape-233-p28.png",
+        "content_wall_assets/carousels/lumify-mar-s05-myths-facts/06-google-shape-234-p28.png"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Myths vs Facts carousel",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-sep-fanadir-rental",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Fanadir Rental Villa",
+      "format": "Rental property gallery",
+      "year": "2023",
+      "caption": "[FOR RENT]  Located in the tranquil Fanadir neighborhood, this rental villa offers 3 ensuite Bedrooms, captivating sea/lagoon views, a private pool and a  fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\nProperty management office: (location to be shared when PM office opens)\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "[FOR RENT]  Located in the tranquil Fanadir neighborhood, this rental villa offers 3 ensuite Bedrooms, captivating sea/lagoon views, a private pool and a  fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\nProperty management office: (location to be shared when PM office opens)\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide04_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide04_pic01.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic02.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic03.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic04.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic05.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic06.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic07.png",
+        "content_wall_assets/sep_elgouna_extract/slide04_pic08.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Rental property gallery",
+        "English copy",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s05-st-regis-amenities",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar St Regis Amenities",
+      "format": "St. Regis Residences amenities post",
+      "year": "2023",
+      "caption": "A dedicated concierge, exclusive amenity spaces, in-residence dining, and valet services are just a few of the extras residents can access from morning to night.",
+      "copyAr": "الخدمات الشخصية المتوفرة على مدار اليوم، المساحات المُصممة خصيصًا لوسائل راحتك، تقديم أشهى المأكولات في وحدتك وخدمات صف السيارة...",
+      "copyEn": "A dedicated concierge, exclusive amenity spaces, in-residence dining, and valet services are just a few of the extras residents can access from morning to night.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s05-st-regis-amenities.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s05-st-regis-amenities.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "St. Regis Residences amenities post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-CphoXgJu5Hc",
+      "client": "Google Arabia",
+      "lane": "Arabic copy",
+      "title": "Google CphoXgJu5Hc",
+      "format": "Cultural carousel",
+      "year": "2025",
+      "caption": ". نظرة إلى الوراء في #اليوم_العالمي_للمرأة، لنحتفل مرة أخرى ببعض رائدات العرب في مختلف المجالات ونتذكر خطواتهن الفارقة، والباقي أثرها حتى الآن نحو المرأة وحقوقها، وما يمكن أن تحققه 💪🏻",
+      "copyAr": ". نظرة إلى الوراء في #اليوم_العالمي_للمرأة، لنحتفل مرة أخرى ببعض رائدات العرب في مختلف المجالات ونتذكر خطواتهن الفارقة، والباقي أثرها حتى الآن نحو المرأة وحقوقها، وما يمكن أن تحققه 💪🏻",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/CphoXgJu5Hc/",
+      "image": "content_wall_assets/instagram/google/CphoXgJu5Hc/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/01.jpg",
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/02.jpg",
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/03.jpg",
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/04.jpg",
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/05.jpg",
+        "content_wall_assets/instagram/google/CphoXgJu5Hc/06.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "Arabic copy",
+        "Cultural social post",
+        "Instagram carousel",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/01.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/02.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/03.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/04.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/05.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/CphoXgJu5Hc/06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "breathe-jan-s05-teaser",
+      "client": "Breathe",
+      "lane": "Brand storytelling",
+      "title": "Breathe Teaser",
+      "format": "Launch teaser post",
+      "year": "2023",
+      "caption": "A journey beyond threads, where softness becomes your signature, and comfort takes center stage. Can you guess what’s coming next?",
+      "copyAr": "الموضوع مش مجرد خيوط وقماش، هنا النعومة وراحتك هي الأهم، تتوقعي ايه هو اللي جاي؟",
+      "copyEn": "A journey beyond threads, where softness becomes your signature, and comfort takes center stage. Can you guess what’s coming next?",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/carousels/breathe-jan-s05-teaser/01-google-shape-576-p74.png",
+      "images": [
+        "content_wall_assets/carousels/breathe-jan-s05-teaser/01-google-shape-576-p74.png",
+        "content_wall_assets/carousels/breathe-jan-s05-teaser/02-google-shape-577-p74.png"
+      ],
+      "tags": [
+        "Breathe",
+        "Brand storytelling",
+        "Launch teaser post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s06-community-reviews",
+      "client": "Lumify Arabia",
+      "lane": "Community mechanics",
+      "title": "Lumify Community Reviews",
+      "format": "Feedback/comments post",
+      "year": "2023",
+      "caption": "Our community can’t stop raving about our Lumify redness reliever eye drops. Haven’t tried it yet? Order yours from the link in bio.",
+      "copyAr": "مجتمعنا لا يتوقف عن الإشادة بقطرات العين لوميفاى للتخفيف من الاحمرار... اطلبوها الآن من الرابط في البايو!",
+      "copyEn": "Our community can’t stop raving about our Lumify redness reliever eye drops. Haven’t tried it yet? Order yours from the link in bio.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s06-community-reviews.jpg",
+      "images": [
+        "content_wall_assets/carousels/lumify-mar-s06-community-reviews/01-google-shape-244-p29.png",
+        "content_wall_assets/carousels/lumify-mar-s06-community-reviews/02-google-shape-245-p29.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Community mechanics",
+        "Feedback/comments post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s07-citygate-designs",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Designs",
+      "format": "CityGate best-in-class designs post",
+      "year": "2023",
+      "caption": "At CityGate New Cairo, every space has been uniquely designed and curated for optimal living, planned as a transformative experience in the residential real-estate market.",
+      "copyAr": "تم تصميم كل مساحة من مساحات سيتي جيت القاهرة الجديدة بأسلوب فريد من نوعه يضمن لك الحياة المثالية التي تتمناها.",
+      "copyEn": "At CityGate New Cairo, every space has been uniquely designed and curated for optimal living, planned as a transformative experience in the residential real-estate market.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s07-citygate-designs.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s07-citygate-designs.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate best-in-class designs post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-sep-bali-private-pool",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Bali Private Pool Rental",
+      "format": "Rental property gallery",
+      "year": "2023",
+      "caption": "[FOR RENT]  Located in the Bali neighborhood, this rental apartments features 2 ensuite bedrooms, a large outdoor area with its own private pool and a fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\nProperty management office: (location to be shared when PM office opens)\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "[FOR RENT]  Located in the Bali neighborhood, this rental apartments features 2 ensuite bedrooms, a large outdoor area with its own private pool and a fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\nProperty management office: (location to be shared when PM office opens)\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide06_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide06_pic01.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic02.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic03.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic04.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic05.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic06.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic07.png",
+        "content_wall_assets/sep_elgouna_extract/slide06_pic08.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Rental property gallery",
+        "English copy",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-C97_cFnt9_L",
+      "client": "Google Arabia",
+      "lane": "Arabic copy",
+      "title": "Google C97_cFnt9_L",
+      "format": "Comment prompt post",
+      "year": "2025",
+      "caption": ". ماذا عليّ أن أفعل الآن؟ ساعدوني في التعليقات 💬",
+      "copyAr": ". ماذا عليّ أن أفعل الآن؟ ساعدوني في التعليقات 💬",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/C97_cFnt9_L/",
+      "image": "content_wall_assets/instagram/google/C97_cFnt9_L/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/C97_cFnt9_L/01.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "Arabic copy",
+        "Comment prompt post",
+        "Static post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/C97_cFnt9_L/01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "breathe-jan-s11-two-year-development",
+      "client": "Breathe",
+      "lane": "Brand storytelling",
+      "title": "Breathe Two Year Development",
+      "format": "Shirt-focused post",
+      "year": "2023",
+      "caption": "At Breathe, we’ve dedicated two years to perfecting the Feel Good Shirt Collection, redefining wardrobe essentials by introducing bamboo material for the first time in Egypt.",
+      "copyAr": "في Breathe، اشتغلنا لمدة سنتين بكل دقة على مجموعة Feel Good، المعمولة من نسيج البامبو لأول مرة في مصر!",
+      "copyEn": "At Breathe, we’ve dedicated two years to perfecting the Feel Good Shirt Collection, redefining wardrobe essentials by introducing bamboo material for the first time in Egypt.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s11-two-year-development.jpg",
+      "images": [
+        "content_wall_assets/samples/breathe-jan-s11-two-year-development.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Brand storytelling",
+        "Shirt-focused post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "arabhardware-10165477576120145",
+      "client": "ArabHardware",
+      "lane": "Tech editorial",
+      "title": "AMD at Computex",
+      "format": "Conference analysis",
+      "year": "2021",
+      "caption": "#مقالات_عرب_هاردوير المد الأحمر، هكذا قد كان عنوان مؤتمر AMD في معرض Computex في هذا الصباح الباكر. وماهي إلا مسألة سنوات قبل أن ترى أحد منتجات الشركة حولك في مكانٍ ما. فماذا يحدث، وهل تنتصر AMD بالفعل؟ لنبدأ مع سلسلة الـ6000M من الكروت الموجهة للأجهزة المحمولة، وبالرغم من إنتصارها على كروت الـ3070 وتناطح مع الـ3080، إلا أن تلك الخطوة أهم بكثير من انتصار في هذا الجيل. هذه صفعة قوية لإنفيديا التي سيطرت على السوق بدون منافس منذ قديم الأزل، لا أدري إن كنا رأينا بطاقات رسومية لـAMD إلا في أجهزة الـMacBook او سلاسل اللابتوبات منخفضة الثمن. وقد رأينا نتائج هذا الإحتكار في تراخي إنفيديا ورفعها للأسعار مع اللعب بالمسميات مثل ما حصل في هذا الجيل وما رأيناه من كروت منخفضة تتفوق على ما أعلى وأغلى منها. لا يهم ما ستقدمه AMD الآن من أداء، ولكن المنافسة هي التي انتظرناها كمستخدمين، وسنرى تبعاتها خلال الأجيال القادم، ولنا في الأجيال الأولى من الـRyzen عبرةً وعظة. وبما أننا نتحدث عن الرسوميات لن نبتعد كثيرًا، لأنها أعلنت اليوم عن الــFidelityFX Super Resolution، المنافسة لتقنية الـDLSS من إنفيديا، نعم تقدم تقنية الـDLSS أداء صارخ وجبار، بل أنها اليوم أحد أعمدة دعم تقنية تتبع الأشعة. وتدرك AMD أن لا فرصة لها في منافسة إنفيديا في الذكاء الإصطناعي ومعالجته، أو حتى الآن على الأقل خصوصًا مع حالة النضج التي وصلت لها تقنية الـDLSS، ولكن الذكاء هنا كان في جعلها تقنية مفتوحة المصدر، لتعمل على أي جهاز وأي محرك العاب، الآن يستطيع المطور أن يستخدم نفس التقنية على الأجهزة المنزلية، وأجهزة AMD وكروت Nvidia شاملًا القديم منها بنفس الكود ودون أن يضيف سطرًا إضافيًا. ونعلم أن السرعة وكلفة التطوير تأتي في أحيانٍ كثيرة قبل الأداء. مما قد يوفر إنتشار أكبر لتقنية AMD والذي قد يجبر Nvidia في نهاية المطاف لجعل تقنيتها هي كذلك مفتوحة المصدر، مثلما حدث مع دعم الـG-Sync لشاشات الـFreeSync. وكلُ في مصلحة المستخدم! ولم تنسى AMD ضحيتها المفضلة إنتل، حيث كان لها نصيب آخر اليوم. حيث تم الإعلان عن أحد اهم مزايا جيل الـZen 3+. وهو إعتماده على طريقة تصنيع رأسية في ذاكرة الكاش، مما أدى لزيادتها لثلاثة أضعاف! هذا ما سيحسن من أداء المعالج في الألعاب بشكل سيصل إلى 15%، ودفعة أداء كبيرة للـAPUs في المستقبل، وكل هذا بالحديث عن معالجات على المقبس الحالي الـZen 4. وآخيرًا، ستكون AMD اولى الشركات في دخول معترك الهواتف الذكية، وتصنيعها لبطاقات رسومية من معمارية RDNA 2 للهواتف الذكية وستكون البداية مع سلسلة الـExynos من سامسونج، وجلب دعم تتبع الأشعة لها، في خبر قد يكون من الأهم خلال هذا المؤتمر لما سيكون له من تأثير كبير على مستقبل الهواتف الذكية واللعب عليها. وفي النهاية استفردت AMD عضلاتها وإستعرضت جميع الأجهزة التي تعمل بها، من الحواسيب للحواسيب المحمولة، للأجهزة المنزلية، وقريبًا الهواتف الذكية. وآخيرا سيارات Tesla التي ستعتمد كذلك عليها لأنظمتها الترفيهية. إن ما تصنعه AMD اليوم، تمهيد صلب لمستقبل قوي، ومنافسة شديدة على جميع الأطراف، لن يكون فيها رابح أكبر من المستخدم!",
+      "copyAr": "#مقالات_عرب_هاردوير المد الأحمر، هكذا قد كان عنوان مؤتمر AMD في معرض Computex في هذا الصباح الباكر. وماهي إلا مسألة سنوات قبل أن ترى أحد منتجات الشركة حولك في مكانٍ ما. فماذا يحدث، وهل تنتصر AMD بالفعل؟ لنبدأ مع سلسلة الـ6000M من الكروت الموجهة للأجهزة المحمولة، وبالرغم من إنتصارها على كروت الـ3070 وتناطح مع الـ3080، إلا أن تلك الخطوة أهم بكثير من انتصار في هذا الجيل. هذه صفعة قوية لإنفيديا التي سيطرت على السوق بدون منافس منذ قديم الأزل، لا أدري إن كنا رأينا بطاقات رسومية لـAMD إلا في أجهزة الـMacBook او سلاسل اللابتوبات منخفضة الثمن. وقد رأينا نتائج هذا الإحتكار في تراخي إنفيديا ورفعها للأسعار مع اللعب بالمسميات مثل ما حصل في هذا الجيل وما رأيناه من كروت منخفضة تتفوق على ما أعلى وأغلى منها. لا يهم ما ستقدمه AMD الآن من أداء، ولكن المنافسة هي التي انتظرناها كمستخدمين، وسنرى تبعاتها خلال الأجيال القادم، ولنا في الأجيال الأولى من الـRyzen عبرةً وعظة. وبما أننا نتحدث عن الرسوميات لن نبتعد كثيرًا، لأنها أعلنت اليوم عن الــFidelityFX Super Resolution، المنافسة لتقنية الـDLSS من إنفيديا، نعم تقدم تقنية الـDLSS أداء صارخ وجبار، بل أنها اليوم أحد أعمدة دعم تقنية تتبع الأشعة. وتدرك AMD أن لا فرصة لها في منافسة إنفيديا في الذكاء الإصطناعي ومعالجته، أو حتى الآن على الأقل خصوصًا مع حالة النضج التي وصلت لها تقنية الـDLSS، ولكن الذكاء هنا كان في جعلها تقنية مفتوحة المصدر، لتعمل على أي جهاز وأي محرك العاب، الآن يستطيع المطور أن يستخدم نفس التقنية على الأجهزة المنزلية، وأجهزة AMD وكروت Nvidia شاملًا القديم منها بنفس الكود ودون أن يضيف سطرًا إضافيًا. ونعلم أن السرعة وكلفة التطوير تأتي في أحيانٍ كثيرة قبل الأداء. مما قد يوفر إنتشار أكبر لتقنية AMD والذي قد يجبر Nvidia في نهاية المطاف لجعل تقنيتها هي كذلك مفتوحة المصدر، مثلما حدث مع دعم الـG-Sync لشاشات الـFreeSync. وكلُ في مصلحة المستخدم! ولم تنسى AMD ضحيتها المفضلة إنتل، حيث كان لها نصيب آخر اليوم. حيث تم الإعلان عن أحد اهم مزايا جيل الـZen 3+. وهو إعتماده على طريقة تصنيع رأسية في ذاكرة الكاش، مما أدى لزيادتها لثلاثة أضعاف! هذا ما سيحسن من أداء المعالج في الألعاب بشكل سيصل إلى 15%، ودفعة أداء كبيرة للـAPUs في المستقبل، وكل هذا بالحديث عن معالجات على المقبس الحالي الـZen 4. وآخيرًا، ستكون AMD اولى الشركات في دخول معترك الهواتف الذكية، وتصنيعها لبطاقات رسومية من معمارية RDNA 2 للهواتف الذكية وستكون البداية مع سلسلة الـExynos من سامسونج، وجلب دعم تتبع الأشعة لها، في خبر قد يكون من الأهم خلال هذا المؤتمر لما سيكون له من تأثير كبير على مستقبل الهواتف الذكية واللعب عليها. وفي النهاية استفردت AMD عضلاتها وإستعرضت جميع الأجهزة التي تعمل بها، من الحواسيب للحواسيب المحمولة، للأجهزة المنزلية، وقريبًا الهواتف الذكية. وآخيرا سيارات Tesla التي ستعتمد كذلك عليها لأنظمتها الترفيهية. إن ما تصنعه AMD اليوم، تمهيد صلب لمستقبل قوي، ومنافسة شديدة على جميع الأطراف، لن يكون فيها رابح أكبر من المستخدم!",
+      "copyPrimary": "ar",
+      "url": "https://business.facebook.com/arabhardware/photos/a.216050710144/10165477576120145/?type=3&av=35243555144&eav=AfYYTtkiUmo_Vxjh82OyAZkRakH0I5VuH4r993Y6olo8KPM8lxMlwM2tCTx4DAGveO8&theater",
+      "image": "content_wall_assets/arabhardware/ah_https_bit_ly_3qSSo4m.jpg",
+      "images": [
+        "content_wall_assets/arabhardware/ah_https_bit_ly_3qSSo4m.jpg"
+      ],
+      "tags": [
+        "ArabHardware",
+        "Tech editorial",
+        "Arabic copy",
+        "Conference analysis"
+      ],
+      "index": 64,
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s10-before-after",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Before After",
+      "format": "Before/after activation",
+      "year": "2023",
+      "caption": "Reveal your radiant transformation with Lumify. Share your before and after results, and we’ll repost them.",
+      "copyAr": "اكشفي عن تحولك المذهل مع لومفياي! شاركينا نتائجك قبل وبعد، وسنقوم بإعادة نشرها!",
+      "copyEn": "Reveal your radiant transformation with Lumify. Share your before and after results, and we’ll repost them.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s10-before-after.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s10-before-after.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Before/after activation",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s09-citygate-golf",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Golf",
+      "format": "CityGate golf/lifestyle post",
+      "year": "2023",
+      "caption": "Immerse yourself in nature at CityGate New Cairo’s golf course, meticulously designed by Thomson, Perret, and Lobb to meet USGA and International Gold Standard standards.",
+      "copyAr": "للطبيعة سحر خاص في ملعب الجولف الخاص بسيتي جيت القاهرة الجديدة... تجربة لعب مميزة وسط جودة العشب الأفضل في المنطقة.",
+      "copyEn": "Immerse yourself in nature at CityGate New Cairo’s golf course, meticulously designed by Thomson, Perret, and Lobb to meet USGA and International Gold Standard standards.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s09-citygate-golf.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s09-citygate-golf.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate golf/lifestyle post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-C_OZz7sNQus",
+      "client": "Google Arabia",
+      "lane": "AI / product social",
+      "title": "Google C_OZz7sNQus",
+      "format": "Instagram carousel",
+      "year": "2025",
+      "caption": ". خرائط Google في خيالنا غير 🗺️ اقترحوا علينا أماكن أخرى لنرسمها 💬",
+      "copyAr": ". خرائط Google في خيالنا غير 🗺️ اقترحوا علينا أماكن أخرى لنرسمها 💬",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/C_OZz7sNQus/?img_index=1",
+      "image": "content_wall_assets/instagram/google/C_OZz7sNQus/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/C_OZz7sNQus/01.jpg",
+        "content_wall_assets/instagram/google/C_OZz7sNQus/02.jpg",
+        "content_wall_assets/instagram/google/C_OZz7sNQus/03.jpg",
+        "content_wall_assets/instagram/google/C_OZz7sNQus/04.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "AI / product social",
+        "Arabic copy",
+        "Instagram carousel",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/C_OZz7sNQus/01.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/C_OZz7sNQus/02.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/C_OZz7sNQus/03.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/C_OZz7sNQus/04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "elgouna-sep-sabina-lagoon-villa",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Sabina Lagoon Villa",
+      "format": "Rental property gallery",
+      "year": "2023",
+      "caption": "[FOR RENT]  A beautiful 4 bedrooms villa overlooking a lagoon located in Sabina, featuring a large outdoor area with its own private pool and a fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "[FOR RENT]  A beautiful 4 bedrooms villa overlooking a lagoon located in Sabina, featuring a large outdoor area with its own private pool and a fully-equipped kitchen.\n\nYou can book your rental unit now through:\n\nHotline: 16650\nEmail: propertymanagement@elgouna.com\nWebsite: www.elgouna.com/\n\n#ElGounaPlus #LifeMadeSimple\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide07_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide07_pic01.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic02.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic03.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic04.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic05.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic06.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic07.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic08.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic09.png",
+        "content_wall_assets/sep_elgouna_extract/slide07_pic10.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Rental property gallery",
+        "English copy",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "breathe-jan-s13-feature-stack",
+      "client": "Breathe",
+      "lane": "Product education",
+      "title": "Breathe Feature Stack",
+      "format": "Shirt-focused post",
+      "year": "2023",
+      "caption": "Explore the Feel Good Shirt Collection, where breathability, antibacterial properties, double-layered bamboo fabric, seamless design, and temperature regulation redefine comfort.",
+      "copyAr": "اكتشفي نفسك من جديد مع مجموعة Feel Good! لأول مرة في مصر مع طبقتين من نسيج البامبو اللي هيخلي جسمك يتنفس من جديد وتصميم انسيابي من غير خيوط...",
+      "copyEn": "Explore the Feel Good Shirt Collection, where breathability, antibacterial properties, double-layered bamboo fabric, seamless design, and temperature regulation redefine comfort.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s13-feature-stack.jpg",
+      "images": [
+        "content_wall_assets/samples/breathe-jan-s13-feature-stack.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Product education",
+        "Shirt-focused post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "youtube-creator-phone-game",
+      "client": "YouTube Arabia",
+      "lane": "Creator / culture",
+      "title": "Creator Phone-Passing Game",
+      "format": "Playable vertical video",
+      "year": "2026",
+      "caption": "لعبة تمرير التليفون: نسخة صناع المحتوى 😍 اخبرونا لمين بتمرروا التليفون؟ 👀",
+      "copyAr": "لعبة تمرير التليفون: نسخة صناع المحتوى 😍 اخبرونا لمين بتمرروا التليفون؟ 👀",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/reel/DTYJfFpjSWM/",
+      "image": "content_wall_assets/videos/youtube/DTYJfFpjSWM-poster.jpg",
+      "images": [
+        "content_wall_assets/videos/youtube/DTYJfFpjSWM-poster.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "content_wall_assets/videos/youtube/DTYJfFpjSWM.mp4",
+          "poster": "content_wall_assets/videos/youtube/DTYJfFpjSWM-poster.jpg",
+          "mime": "video/mp4"
+        }
+      ],
+      "tags": [
+        "YouTube Arabia",
+        "Creator / culture",
+        "Video",
+        "Community mechanics",
+        "Arabic copy"
+      ],
+      "aspect": "portrait",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s09-ramadan-all-day",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Ramadan All Day",
+      "format": "Ramadan product-use post",
+      "year": "2023",
+      "caption": "From suhoor till iftar, let Lumify keep your eyes looking bright all Ramadan long.",
+      "copyAr": "من السحور للإفطار.. ومن الإفطار للسحور، لوميفاي دائمًا معك لعيون تلمع طوال رمضان!",
+      "copyEn": "From suhoor till iftar, let Lumify keep your eyes looking bright all Ramadan long.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s09-ramadan-all-day.jpg",
+      "images": [
+        "content_wall_assets/carousels/lumify-mar-s09-ramadan-all-day/01-google-shape-276-p32.png",
+        "content_wall_assets/carousels/lumify-mar-s09-ramadan-all-day/02-google-shape-277-p32.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Ramadan product-use post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s14-lusail-brand-proof",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Lusail Brand Proof",
+      "format": "Qatari Diar branding post",
+      "year": "2023",
+      "caption": "Qatari Diar’s flagship project Lusail City quickly gained praise for its innovative approach to real estate and reflects the company’s values: dedication, integrity, accountability, ownership, and respect.",
+      "copyAr": "منذ بداية العمل في المشروع مع نهاية 2005 وحتى الآن، يشكل مشروع مدينة لوسيل مثالًا على التفاني والإبداع في مجال العقارات.",
+      "copyEn": "Qatari Diar’s flagship project Lusail City quickly gained praise for its innovative approach to real estate and reflects the company’s values: dedication, integrity, accountability, ownership, and respect.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s14-lusail-brand-proof.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s14-lusail-brand-proof.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "Qatari Diar branding post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-sep-blue-spectrum",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Shades Of Blue",
+      "format": "Lifestyle static post",
+      "year": "2023",
+      "caption": "El Gouna's beauty comes in all shades of blue. Dive into the spectrum.\n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "El Gouna's beauty comes in all shades of blue. Dive into the spectrum.\n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide03_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide03_pic01.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Lifestyle static post",
+        "English copy",
+        "Static post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-DL8xpwuNCdz",
+      "client": "Google Arabia",
+      "lane": "AI / product social",
+      "title": "Google DL8xpwuNCdz",
+      "format": "AI education carousel",
+      "year": "2025",
+      "caption": "احفظوها للاحقًا ✨ أهم ٧ مصطلحات الذكاء الإصطناعي باللغة العربية 🤓 #أحسن_مع_Gemini",
+      "copyAr": "احفظوها للاحقًا ✨ أهم ٧ مصطلحات الذكاء الإصطناعي باللغة العربية 🤓 #أحسن_مع_Gemini",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/DL8xpwuNCdz/?img_index=1",
+      "image": "content_wall_assets/instagram/google/DL8xpwuNCdz/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/01.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/02.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/03.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/04.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/05.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/06.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/07.jpg",
+        "content_wall_assets/instagram/google/DL8xpwuNCdz/08.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "AI / product social",
+        "Arabic copy",
+        "AI education carousel",
+        "Instagram carousel",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/01.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/02.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/03.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/04.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/05.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/06.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/07.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DL8xpwuNCdz/08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arabhardware-10165583013535145",
+      "client": "ArabHardware",
+      "lane": "Tech editorial",
+      "title": "Windows 11 history pattern",
+      "format": "Opinion article",
+      "year": "2021",
+      "caption": "#مقالات_عرب_هاردوير لطالما قد كرهت صف التاريخ في المدرسة، ما الإستفادة من قراءة قصص أقوام مضت. ولكن أدركت فيما بعد أن ما الزمن إلا دائرة تكرر نفسها. وأن علينا التعلم لمعرفة مكاننا من تلك الدائرة وتخطي أخطاء من كانوا عليها قبلنا. ويبدو أن مايكروسوفت كالعادة تهمل تلك الدائرة وتعيد تكرار أخطائها مرةً أخرى. منذ فجر التاريخ، أو ليس بذلك القدم ولكن منذ Windows ME، هناك نمط الـ \"الأصدار الجديد\" ثم \"الإصدار السيئ\" من الويندوز، Windows ME كان سيئًا، وويندوز XP كان اسطورة، ويندوز فيستا كان كارثة، ثم ويندوز 7 كان هو الأفضل حتى الآن من وجهة نظر الكثير. ويندوز 8 كان كارثةً أخرى، ثم ويندوز 10 كان نجاحًا باهرًا وأحد أفضل الأنظمة. ثم ويندوز 11؟ تمنيت أن تتخطى مايكروسوفت تلك ولكن يبدو أنها تتكرر مرةً أخرى ما إعلانهم بأن دعم الـ TPM أمر أساسي، ولم تكتف بذلك، بل أن هناك عددًا محدودًا من المعالجات المدعومة. فإن كان جهازك أقدم من الجيل الثامن من إنتل، او جيل الـ2000 من الرايزن. مبروك، مايكروسوفت تخبرك بأن عليك رمي جهازك في القمامة إذا كنت تريد التحديث إلى ويندوز 11. هذه هي الحقيقة، مايكروسوفت لا تستطيع إجبار المصنعين على الاهتمام بالحماية، فتقوم بإرغامهم عليها. والضحية هو المستخدم. قطاع كبير من المستخدمين مرتاح تمامًا مع أجهزته التي تلبي جميع مطالبهم، العديد من المعالجات الغير مدعومة مازالت تؤدي أداءً يعتمد عليه. تخيل عزيزي القارئ ان الـ Threadripper 1950X غير مدعوم بينما يدعم الويندوز الجديد الـ Athlon Gold 3150C! التغيير مطلوب، الكل يريد ميزات أمان أفضل لجهازه، ولكن عندما تقرر إنهاء دعم ما لا يقل عن 70% من الأجهزة العاملة حاليًا، فهذا قرار غبي ولا مبرر له. وبالرغم من أننا سنرى حلول ملتوية لتشغيل ويندوز 11 على الأجهزة الأقدم، وأن لمايكروسوفت باع طويل في القرارات الغبية التي رجعت عنها مثل قرارات إطلاق Xbox One التي قتلت الجهاز قبل أن ينزل الأسواق. الا انه يبدو ان التاريخ يكرر نفسه، وتظل مايكروسوفت الطالب الفاشل الذي لا يتعلم!",
+      "copyAr": "#مقالات_عرب_هاردوير لطالما قد كرهت صف التاريخ في المدرسة، ما الإستفادة من قراءة قصص أقوام مضت. ولكن أدركت فيما بعد أن ما الزمن إلا دائرة تكرر نفسها. وأن علينا التعلم لمعرفة مكاننا من تلك الدائرة وتخطي أخطاء من كانوا عليها قبلنا. ويبدو أن مايكروسوفت كالعادة تهمل تلك الدائرة وتعيد تكرار أخطائها مرةً أخرى. منذ فجر التاريخ، أو ليس بذلك القدم ولكن منذ Windows ME، هناك نمط الـ \"الأصدار الجديد\" ثم \"الإصدار السيئ\" من الويندوز، Windows ME كان سيئًا، وويندوز XP كان اسطورة، ويندوز فيستا كان كارثة، ثم ويندوز 7 كان هو الأفضل حتى الآن من وجهة نظر الكثير. ويندوز 8 كان كارثةً أخرى، ثم ويندوز 10 كان نجاحًا باهرًا وأحد أفضل الأنظمة. ثم ويندوز 11؟ تمنيت أن تتخطى مايكروسوفت تلك ولكن يبدو أنها تتكرر مرةً أخرى ما إعلانهم بأن دعم الـ TPM أمر أساسي، ولم تكتف بذلك، بل أن هناك عددًا محدودًا من المعالجات المدعومة. فإن كان جهازك أقدم من الجيل الثامن من إنتل، او جيل الـ2000 من الرايزن. مبروك، مايكروسوفت تخبرك بأن عليك رمي جهازك في القمامة إذا كنت تريد التحديث إلى ويندوز 11. هذه هي الحقيقة، مايكروسوفت لا تستطيع إجبار المصنعين على الاهتمام بالحماية، فتقوم بإرغامهم عليها. والضحية هو المستخدم. قطاع كبير من المستخدمين مرتاح تمامًا مع أجهزته التي تلبي جميع مطالبهم، العديد من المعالجات الغير مدعومة مازالت تؤدي أداءً يعتمد عليه. تخيل عزيزي القارئ ان الـ Threadripper 1950X غير مدعوم بينما يدعم الويندوز الجديد الـ Athlon Gold 3150C! التغيير مطلوب، الكل يريد ميزات أمان أفضل لجهازه، ولكن عندما تقرر إنهاء دعم ما لا يقل عن 70% من الأجهزة العاملة حاليًا، فهذا قرار غبي ولا مبرر له. وبالرغم من أننا سنرى حلول ملتوية لتشغيل ويندوز 11 على الأجهزة الأقدم، وأن لمايكروسوفت باع طويل في القرارات الغبية التي رجعت عنها مثل قرارات إطلاق Xbox One التي قتلت الجهاز قبل أن ينزل الأسواق. الا انه يبدو ان التاريخ يكرر نفسه، وتظل مايكروسوفت الطالب الفاشل الذي لا يتعلم!",
+      "copyPrimary": "ar",
+      "url": "https://www.facebook.com/arabhardware/photos/a.216050710144/10165583013535145/",
+      "image": "content_wall_assets/arabhardware/ah_10165583013535145.jpg",
+      "images": [
+        "content_wall_assets/arabhardware/ah_10165583013535145.jpg"
+      ],
+      "tags": [
+        "ArabHardware",
+        "Tech editorial",
+        "Arabic copy",
+        "Opinion article"
+      ],
+      "index": 66,
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s11-looking-fresh",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Looking Fresh",
+      "format": "Looking fresh during Ramadan",
+      "year": "2023",
+      "caption": "Less sleep? More screens? No problem. Lumify keeps your eyes looking fresh, bright, and ready for anything. Just one drop, and you’re good to go.",
+      "copyAr": "القليل من النوم والكثير من الشاشات؟ أعيدي لعيونك حيويتها الطبيعية مع لوميفاي! قطرة واحدة تكفي...",
+      "copyEn": "Less sleep? More screens? No problem. Lumify keeps your eyes looking fresh, bright, and ready for anything. Just one drop, and you’re good to go.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s11-looking-fresh.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s11-looking-fresh.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Looking fresh during Ramadan",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s08-citygate-amenities",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Amenities",
+      "format": "CityGate amenities post",
+      "year": "2023",
+      "caption": "CityGate New Cairo offers community centers, four schools, a sports club, a medical complex, and entertainment and retail space for a complete lifestyle.",
+      "copyAr": "بداية من النادي الرياضي، المساحات التجارية والترفيهية، وحتى المجمع الطبي و٤ مدارس على أعلى مستوى.",
+      "copyEn": "CityGate New Cairo offers community centers, four schools, a sports club, a medical complex, and entertainment and retail space for a complete lifestyle.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s08-citygate-amenities.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s08-citygate-amenities.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate amenities post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "breathe-jan-s18-pain-point-bamboo",
+      "client": "Breathe",
+      "lane": "Brand storytelling",
+      "title": "Breathe Pain Point Bamboo",
+      "format": "Booklet concept",
+      "year": "2023",
+      "caption": "You deserve better than the endless itch-scratch cycle. Upgrade with single and double-layer bamboo magic: seamless design and antibacterial fabric for all-day freshness.",
+      "copyAr": "عشان انتي تستاهلي الأحسن! Breathe عملتلك تيشرتات البامبو لأول مرة في مصر! مع طبقتين من نسيج البامبو، وتصميم مريح بدون خياطة...",
+      "copyEn": "You deserve better than the endless itch-scratch cycle. Upgrade with single and double-layer bamboo magic: seamless design and antibacterial fabric for all-day freshness.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s18-pain-point-bamboo.jpg",
+      "images": [
+        "content_wall_assets/carousels/breathe-jan-s18-pain-point-bamboo/01-google-shape-711-p87.jpg",
+        "content_wall_assets/carousels/breathe-jan-s18-pain-point-bamboo/02-google-shape-712-p87.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Brand storytelling",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-Cxu6gS7uDSV",
+      "client": "Google Arabia",
+      "lane": "Arabic copy",
+      "title": "Google Cxu6gS7uDSV",
+      "format": "Birthday cultural post",
+      "year": "2025",
+      "caption": ". الأولويات أحيانًا تتغير مع السن 👨🏻 #عيد_ميلاد_Google_الـ٢٥",
+      "copyAr": ". الأولويات أحيانًا تتغير مع السن 👨🏻 #عيد_ميلاد_Google_الـ٢٥",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/Cxu6gS7uDSV/",
+      "image": "content_wall_assets/instagram/google/Cxu6gS7uDSV/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/Cxu6gS7uDSV/01.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "Arabic copy",
+        "Birthday cultural post",
+        "Static post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/Cxu6gS7uDSV/01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "elgouna-sep-tawila-haven",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Tawila Haven",
+      "format": "Destination static post",
+      "year": "2023",
+      "caption": "Discover Tawila: A tranquil haven nestled in the heart of El Gouna. \n\nThree islands, a mesmerizing seawater lake, just moments from Abu Tig Marina. \n\nDiscover beauty and serenity here. \n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "Discover Tawila: A tranquil haven nestled in the heart of El Gouna. \n\nThree islands, a mesmerizing seawater lake, just moments from Abu Tig Marina. \n\nDiscover beauty and serenity here. \n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide05_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide05_pic01.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Destination static post",
+        "English copy",
+        "Static post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "lumify-mar-s12-daily-routine",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Daily Routine",
+      "format": "Daily routine post",
+      "year": "2023",
+      "caption": "The secret to feeling and looking your best? It’s all in the routine. Stay consistent and let Lumify be part of your daily glow-up.",
+      "copyAr": "عاداتك اليومية هي السر للشعور بأفضل حال والظهور بأروع مظهر! استخدمي لوميفاي في روتينك اليومي وكوني متألقة على الدوام.",
+      "copyEn": "The secret to feeling and looking your best? It’s all in the routine. Stay consistent and let Lumify be part of your daily glow-up.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s12-daily-routine.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s12-daily-routine.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Daily routine post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s10-citygate-business-parks",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Business Parks",
+      "format": "CityGate business parks post",
+      "year": "2023",
+      "caption": "CityGate New Cairo’s Business Parks offer sustainable design solutions and retail and entertainment areas that bring people together to learn, gather, and celebrate.",
+      "copyAr": "جاهزين للعمل صباحًا، مستعدين للإحتفال ليلًا! مساحات العمل في مجمع الأعمال الخاص بسيتي جيت القاهرة الجديدة تقدم لكم تجربة جديدة كليًا للأعمال.",
+      "copyEn": "CityGate New Cairo’s Business Parks offer sustainable design solutions and retail and entertainment areas that bring people together to learn, gather, and celebrate.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s10-citygate-business-parks.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s10-citygate-business-parks.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate business parks post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "youtube-yoodle-oud-culture",
+      "client": "YouTube Arabia",
+      "lane": "Brand storytelling",
+      "title": "Oud History Yoodle",
+      "format": "Playable vertical video",
+      "year": "2024",
+      "caption": "كيف بدأ العود… إسراء تشرح لنا تاريخ الآلة المميزة! لا تنسوا الضغط على شعار YouTube اليوم للمزيد من محتوى العود. 🎼",
+      "copyAr": "كيف بدأ العود… إسراء تشرح لنا تاريخ الآلة المميزة! لا تنسوا الضغط على شعار YouTube اليوم للمزيد من محتوى العود. 🎼",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/reel/DBTTmF8ICgK/",
+      "image": "content_wall_assets/videos/youtube/DBTTmF8ICgK-poster.jpg",
+      "images": [
+        "content_wall_assets/videos/youtube/DBTTmF8ICgK-poster.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "content_wall_assets/videos/youtube/DBTTmF8ICgK.mp4",
+          "poster": "content_wall_assets/videos/youtube/DBTTmF8ICgK-poster.jpg",
+          "mime": "video/mp4"
+        }
+      ],
+      "tags": [
+        "YouTube Arabia",
+        "Brand storytelling",
+        "Campaigns",
+        "Creator / culture",
+        "Video",
+        "Arabic copy"
+      ],
+      "aspect": "portrait",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "breathe-jan-s25-lead-ad",
+      "client": "Breathe",
+      "lane": "Product education",
+      "title": "Breathe Lead Ad",
+      "format": "Single lead ad",
+      "year": "2023",
+      "caption": "Experience unmatched comfort in shirts featuring breathability, antibacterial properties, double-layered bamboo fabric, seamless design, temperature regulation, and non-transparency. Redefine your wardrobe. Shop now.",
+      "copyAr": "عيشي تجربة ملهاش مثيل مع Breathe، وخلي جسمك يتنفس مع تيشرتات البامبو اللي هتوفرلك التهوية اللي محتاجاها... اشتري راحتك!",
+      "copyEn": "Experience unmatched comfort in shirts featuring breathability, antibacterial properties, double-layered bamboo fabric, seamless design, temperature regulation, and non-transparency. Redefine your wardrobe. Shop now.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s25-lead-ad.jpg",
+      "images": [
+        "content_wall_assets/carousels/breathe-jan-s25-lead-ad/01-google-shape-767-p94.jpg",
+        "content_wall_assets/carousels/breathe-jan-s25-lead-ad/02-google-shape-772-p94.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Product education",
+        "Single lead ad",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-DZIPz0MI42Z",
+      "client": "Google Arabia",
+      "lane": "AI / product social",
+      "title": "Google DZIPz0MI42Z",
+      "format": "Playable Instagram video",
+      "year": "2025",
+      "caption": "تشجيع منتخبك ليه طعم تاني! ومع Google Gemini كل لحظة هتكون أسرع، أمتع، وأذكى. #وقت_ما_تشجع_بدع #GoogleGemini #Ad",
+      "copyAr": "تشجيع منتخبك ليه طعم تاني! ومع Google Gemini كل لحظة هتكون أسرع، أمتع، وأذكى. #وقت_ما_تشجع_بدع #GoogleGemini #Ad",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/DZIPz0MI42Z/",
+      "image": "content_wall_assets/instagram/google/DZIPz0MI42Z/01-poster.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/DZIPz0MI42Z/01-poster.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "AI / product social",
+        "Arabic copy",
+        "Creator-led product post",
+        "Video"
+      ],
+      "aspect": "portrait",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "video",
+          "src": "content_wall_assets/instagram/google/DZIPz0MI42Z/01.mp4",
+          "poster": "content_wall_assets/instagram/google/DZIPz0MI42Z/01-poster.jpg",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "lumify-mar-s17-screen-strain",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Screen Strain",
+      "format": "USP post",
+      "year": "2023",
+      "caption": "Staring at screens all day? Give your eyes a break with Lumify. Brighten and bring back that clear gaze.",
+      "copyAr": "هل يمضي يومكم أمام الشاشات؟ امنحوا عينيكم استراحة مع لوميفاي.. انتعاش، إشراق، ونظرة صافية أكثر من أي وقتٍ مضى!",
+      "copyEn": "Staring at screens all day? Give your eyes a break with Lumify. Brighten and bring back that clear gaze.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s17-screen-strain.jpg",
+      "images": [
+        "content_wall_assets/carousels/lumify-mar-s17-screen-strain/01-google-shape-362-p40.jpg",
+        "content_wall_assets/carousels/lumify-mar-s17-screen-strain/02-google-shape-363-p40.png"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "USP post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s12-citygate-education",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Education",
+      "format": "CityGate education post",
+      "year": "2023",
+      "caption": "You want the best for your child, so do we. CityGate New Cairo creates a new learning environment and enables quality education for future leaders.",
+      "copyAr": "أطفال اليوم.. هم قادة المستقبل! البيئة المحيطة بأطفالك وتقديم أفضل جودة لتعليمهم هي أساس التطوير في سيتي جيت القاهرة الجديدة.",
+      "copyEn": "You want the best for your child, so do we. CityGate New Cairo creates a new learning environment and enables quality education for future leaders.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s12-citygate-education.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s12-citygate-education.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate education post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-resale-july-s08-heritage",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Elgouna Heritage",
+      "format": "Feed post",
+      "year": "2023",
+      "caption": "Architecture in El Gouna honors styles and aesthetics from Pharaonic times through Islamic-inspired elements, using state-of-the-art technology to connect past and present and build for the future.",
+      "copyEn": "Architecture in El Gouna honors styles and aesthetics from Pharaonic times through Islamic-inspired elements, using state-of-the-art technology to connect past and present and build for the future.",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/samples/elgouna-resale-july-s08-heritage.jpg",
+      "images": [
+        "content_wall_assets/samples/elgouna-resale-july-s08-heritage.jpg"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Feed post",
+        "English copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "arabhardware-10165549625285145",
+      "client": "ArabHardware",
+      "lane": "Tech editorial",
+      "title": "ArabHardware relaunch manifesto",
+      "format": "Relaunch post",
+      "year": "2021",
+      "caption": "من 2001 إلى 2021، عشرون عامًا في الخدمة. منذ بداية عرب هاردوير كان الحرص هو تقديم المساعدة والمعرفة، من عصور المنتديات الرقمية مرورًا بثورة المواقع والمحتوى المرئي وآخيرًا مواقع التواصل الاجتماعي والهواتف الذكية، كنا دائمًا معكم لنوفر المحتوى. لأنك تستحق ان تعرف، وإيمانًا بأهمية إثراء المحتوى العربي ليضاهي أقرانه من باقي اللغات. ولأن الجودة هي أحد طبائع محتوى عرب هاردوير، وإيصاله في أفضل شكل ممكن كان الغاية منذ اليوم الأول، يسرنا الإعلان عن أن أحد أكبر المواقع التقنية في الشرق الأوسط الآن في شكل جديد، بشكلٍ عصري وجذاب. تم تصميم الموقع لكي يتمحور حولك أنت: القارئ، وليوفر السهولة الأكبر والأمتع، ويفتح آفاقًا جديدةً لنا لإيصال المعلومة في أفضل شكل. أيها السيدات والسادة، إليكم موقع عرب هاردوير بشكله الجديد! Arabhardware.net ننوه أن الموقع قد يحتوي على بعض العثرات التقنية، إن واجهت أحدها ساعدنا في الكشف عنها بإستخدام صفحة \"إتصل بنا\" في أسفل الموقع. وننوه كذلك أن التجديد لم يطل الموقع الرسمي وحسب، إنتظروا عرب هاردوير على مواقع التواصل الإجتماعي بشكل لم تروه من قبل 😉",
+      "copyAr": "من 2001 إلى 2021، عشرون عامًا في الخدمة. منذ بداية عرب هاردوير كان الحرص هو تقديم المساعدة والمعرفة، من عصور المنتديات الرقمية مرورًا بثورة المواقع والمحتوى المرئي وآخيرًا مواقع التواصل الاجتماعي والهواتف الذكية، كنا دائمًا معكم لنوفر المحتوى. لأنك تستحق ان تعرف، وإيمانًا بأهمية إثراء المحتوى العربي ليضاهي أقرانه من باقي اللغات. ولأن الجودة هي أحد طبائع محتوى عرب هاردوير، وإيصاله في أفضل شكل ممكن كان الغاية منذ اليوم الأول، يسرنا الإعلان عن أن أحد أكبر المواقع التقنية في الشرق الأوسط الآن في شكل جديد، بشكلٍ عصري وجذاب. تم تصميم الموقع لكي يتمحور حولك أنت: القارئ، وليوفر السهولة الأكبر والأمتع، ويفتح آفاقًا جديدةً لنا لإيصال المعلومة في أفضل شكل. أيها السيدات والسادة، إليكم موقع عرب هاردوير بشكله الجديد! Arabhardware.net ننوه أن الموقع قد يحتوي على بعض العثرات التقنية، إن واجهت أحدها ساعدنا في الكشف عنها بإستخدام صفحة \"إتصل بنا\" في أسفل الموقع. وننوه كذلك أن التجديد لم يطل الموقع الرسمي وحسب، إنتظروا عرب هاردوير على مواقع التواصل الإجتماعي بشكل لم تروه من قبل 😉",
+      "copyPrimary": "ar",
+      "url": "https://www.facebook.com/arabhardware/photos/a.216050710144/10165549625285145/",
+      "image": "content_wall_assets/arabhardware/ah_10165549625285145.jpg",
+      "images": [
+        "content_wall_assets/arabhardware/ah_10165549625285145.jpg"
+      ],
+      "tags": [
+        "ArabHardware",
+        "Tech editorial",
+        "Arabic copy",
+        "Relaunch post"
+      ],
+      "index": 65,
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-DEIB7GwJ61G",
+      "client": "Google Arabia",
+      "lane": "Arabic copy",
+      "title": "Google DEIB7GwJ61G",
+      "format": "Playable Instagram video",
+      "year": "2025",
+      "caption": ". قوقل، جوجل، غوغل، كيف تكتبوها في بلدكم؟ شاركونا في التعليقات!",
+      "copyAr": ". قوقل، جوجل، غوغل، كيف تكتبوها في بلدكم؟ شاركونا في التعليقات!",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/DEIB7GwJ61G/",
+      "image": "content_wall_assets/instagram/google/DEIB7GwJ61G/01-poster.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/DEIB7GwJ61G/01-poster.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "Arabic copy",
+        "Community language prompt",
+        "Video"
+      ],
+      "aspect": "portrait",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "video",
+          "src": "content_wall_assets/instagram/google/DEIB7GwJ61G/01.mp4",
+          "poster": "content_wall_assets/instagram/google/DEIB7GwJ61G/01-poster.jpg",
+          "mime": "video/mp4"
+        }
+      ]
+    },
+    {
+      "id": "lumify-mar-s04-ramadan-greeting",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Ramadan Greeting",
+      "format": "Ramadan greeting",
+      "year": "2023",
+      "caption": "May this holy month bring you peace, joy, and countless blessings. Wishing you and your loved ones a Ramadan filled with light and serenity.",
+      "copyAr": "في هذا الشهر الكريم، تضيء العيون بالأمل، وتعكس نور البركة والفرح في كل يوم... رمضان يضيء عيونكم بالخير والبركات!",
+      "copyEn": "May this holy month bring you peace, joy, and countless blessings. Wishing you and your loved ones a Ramadan filled with light and serenity.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s04-ramadan-greeting.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s04-ramadan-greeting.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Ramadan greeting",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s11-citygate-wellness",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Citygate Wellness",
+      "format": "CityGate recreation post",
+      "year": "2023",
+      "caption": "CityGate New Cairo promotes wellness with fresh air, green spaces, four main parks, and walking trails.",
+      "copyAr": "نلتزم في سيتي جيت القاهرة الجديدة بتقديم أفضل ما يفيد صحتك ويحسنها مع الطبيعة المحيطة بك في كل مكان...",
+      "copyEn": "CityGate New Cairo promotes wellness with fresh air, green spaces, four main parks, and walking trails.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s11-citygate-wellness.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s11-citygate-wellness.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "CityGate recreation post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "breathe-jan-s07-modest-women",
+      "client": "Breathe",
+      "lane": "Brand storytelling",
+      "title": "Breathe Modest Women",
+      "format": "Collection positioning post",
+      "year": "2023",
+      "caption": "Break free from every boundary that holds you back from your full potential. Introducing our Feel Good Shirt Collection tailored to cater to the unique requirements of modest women.",
+      "copyAr": "اتحرري من كل الحدود، وانطلقي في رحلة تكشف لك عن قدراتك الحقيقية مع مجموعة Feel Good، المصممة خصيصًا عشان تناسب احتياجاتك",
+      "copyEn": "Break free from every boundary that holds you back from your full potential. Introducing our Feel Good Shirt Collection tailored to cater to the unique requirements of modest women.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s07-modest-women.jpg",
+      "images": [
+        "content_wall_assets/samples/breathe-jan-s07-modest-women.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Brand storytelling",
+        "Collection positioning post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-sep-toktoks-mobility",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Toktoks Mobility",
+      "format": "Mobility static post",
+      "year": "2023",
+      "caption": "Need to get somewhere fast? \n\nEl Gouna's Toktoks are here to take you from your home where you want to go!\n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyEn": "Need to get somewhere fast? \n\nEl Gouna's Toktoks are here to take you from your home where you want to go!\n\nFor more information, please call 16595 or send us a DM with your contact information and we will get in touch with you shortly.\n\n#TheSmoothestProcess #ElGounaResaleDepartment\n#ElGouna #ElGounaStateOfMind\n#OrascomDevelopment #RedSea\n#Egypt #GreenElGouna #LifeAsItShouldBe",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/sep_elgouna_extract/slide09_pic01.png",
+      "images": [
+        "content_wall_assets/sep_elgouna_extract/slide09_pic01.png"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Mobility static post",
+        "English copy",
+        "Static post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-DO4Vl1VEgh-",
+      "client": "Google Arabia",
+      "lane": "AI / product social",
+      "title": "Google DO4Vl1VEgh-",
+      "format": "Product offer carousel",
+      "year": "2025",
+      "caption": ". نماذج أذكى، القدرة على إنشاء الفيديوهات، مساحة أكبر وأكثر! ✨ لطلاب الجامعات في مصر والسعودية، سجلوا الآن: goo.gle/freepro",
+      "copyAr": ". نماذج أذكى، القدرة على إنشاء الفيديوهات، مساحة أكبر وأكثر! ✨ لطلاب الجامعات في مصر والسعودية، سجلوا الآن: goo.gle/freepro",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/DO4Vl1VEgh-/?img_index=1",
+      "image": "content_wall_assets/instagram/google/DO4Vl1VEgh-/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/01.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/02.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/03.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/04.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/05.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/06.jpg",
+        "content_wall_assets/instagram/google/DO4Vl1VEgh-/07.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "AI / product social",
+        "Arabic copy",
+        "Product offer post",
+        "Instagram carousel",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/01.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/02.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/03.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/04.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/05.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/06.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DO4Vl1VEgh-/07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lumify-mar-s19-eid-greeting",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Eid Greeting",
+      "format": "Eid greeting post",
+      "year": "2023",
+      "caption": "This Eid, let your eyes shine as bright as your spirit with Lumify, because every special moment deserves a clearer, brighter view.",
+      "copyAr": "كل عيد وأنتم بخير، ليكن عيدكم متألق، لامع، ومشرق كعيونكم مع لوميفاي!",
+      "copyEn": "This Eid, let your eyes shine as bright as your spirit with Lumify, because every special moment deserves a clearer, brighter view.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s19-eid-greeting.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s19-eid-greeting.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Eid greeting post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s04-st-regis-residences",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar St Regis Residences",
+      "format": "St. Regis Residences post",
+      "year": "2023",
+      "caption": "The Residences at The St. Regis Cairo provide bespoke services and style, inviting residents to immerse in sophisticated surroundings and weave the extraordinary into the everyday.",
+      "copyAr": "مفهوم جديد لحياة الرفاهية في الشقق الفندقية لسانت ريجيس القاهرة!",
+      "copyEn": "The Residences at The St. Regis Cairo provide bespoke services and style, inviting residents to immerse in sophisticated surroundings and weave the extraordinary into the everyday.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s04-st-regis-residences.jpg",
+      "images": [
+        "content_wall_assets/samples/qatari-diar-feb-s04-st-regis-residences.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "St. Regis Residences post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "breathe-jan-s10-confidence-coverage",
+      "client": "Breathe",
+      "lane": "Product education",
+      "title": "Breathe Confidence Coverage",
+      "format": "Confidence/coverage post",
+      "year": "2023",
+      "caption": "We’re weaving confidence into every fabric, giving you the power to stand tall and shine brightly. Personalized coverage with various sizes and lengths, because confidence is as unique as you are.",
+      "copyAr": "في Breathe، احنا بنهتم بأدق التفاصيل علشان تقدري تحسي بالثقة والراحة، مع مجموعتنا Feel Good المصممة عشان توفر لكِ التغطية المثالية لجسمك وتحافظ على أناقتك.",
+      "copyEn": "We’re weaving confidence into every fabric, giving you the power to stand tall and shine brightly. Personalized coverage with various sizes and lengths, because confidence is as unique as you are.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/breathe-jan-s10-confidence-coverage.jpg",
+      "images": [
+        "content_wall_assets/samples/breathe-jan-s10-confidence-coverage.jpg"
+      ],
+      "tags": [
+        "Breathe",
+        "Product education",
+        "Confidence/coverage post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "elgouna-resale-july-s03-architecture",
+      "client": "El Gouna Resale",
+      "lane": "Real estate / placemaking",
+      "title": "Elgouna Architecture",
+      "format": "Feed post",
+      "year": "2023",
+      "caption": "Architectural motifs across homes, hotels, and facilities create the homogenous vibe that makes El Gouna a unique town.",
+      "copyEn": "Architectural motifs across homes, hotels, and facilities create the homogenous vibe that makes El Gouna a unique town.",
+      "copyPrimary": "en",
+      "url": "",
+      "image": "content_wall_assets/samples/elgouna-resale-july-s03-architecture.jpg",
+      "images": [
+        "content_wall_assets/samples/elgouna-resale-july-s03-architecture.jpg"
+      ],
+      "tags": [
+        "El Gouna Resale",
+        "Real estate / placemaking",
+        "Feed post",
+        "English copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "google-DZsdpjLn6dJ",
+      "client": "Google Arabia",
+      "lane": "AI / product social",
+      "title": "Google DZsdpjLn6dJ",
+      "format": "Gemini social carousel",
+      "year": "2025",
+      "caption": "أنا و Gemini بعد مباريات هذا الاسبوع 😂😂",
+      "copyAr": "أنا و Gemini بعد مباريات هذا الاسبوع 😂😂",
+      "copyPrimary": "ar",
+      "url": "https://www.instagram.com/p/DZsdpjLn6dJ/?img_index=1",
+      "image": "content_wall_assets/instagram/google/DZsdpjLn6dJ/01.jpg",
+      "images": [
+        "content_wall_assets/instagram/google/DZsdpjLn6dJ/01.jpg",
+        "content_wall_assets/instagram/google/DZsdpjLn6dJ/02.jpg",
+        "content_wall_assets/instagram/google/DZsdpjLn6dJ/03.jpg",
+        "content_wall_assets/instagram/google/DZsdpjLn6dJ/04.jpg"
+      ],
+      "tags": [
+        "Google Arabia",
+        "AI / product social",
+        "Arabic copy",
+        "Gemini social meme",
+        "Instagram carousel",
+        "Multi-image post"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%",
+      "media": [
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DZsdpjLn6dJ/01.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DZsdpjLn6dJ/02.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DZsdpjLn6dJ/03.jpg"
+        },
+        {
+          "type": "image",
+          "src": "content_wall_assets/instagram/google/DZsdpjLn6dJ/04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lumify-mar-s07-spotlight-quote",
+      "client": "Lumify Arabia",
+      "lane": "Product education",
+      "title": "Lumify Spotlight Quote",
+      "format": "Nice quote post",
+      "year": "2023",
+      "caption": "Lumify, because your eyes deserve the spotlight.",
+      "copyAr": "لوميفاي… لأن عينيك تستحق كل الأضواء!",
+      "copyEn": "Lumify, because your eyes deserve the spotlight.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/lumify-mar-s07-spotlight-quote.jpg",
+      "images": [
+        "content_wall_assets/samples/lumify-mar-s07-spotlight-quote.jpg"
+      ],
+      "tags": [
+        "Lumify Arabia",
+        "Product education",
+        "Nice quote post",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    },
+    {
+      "id": "qatari-diar-feb-s17-sports-day",
+      "client": "Qatari Diar Egypt",
+      "lane": "Real estate / placemaking",
+      "title": "Qatari Diar Sports Day",
+      "format": "Qatar National Sports Day observance",
+      "year": "2023",
+      "caption": "Wishing you a happy, energetic, and healthy Qatar National Sports Day.",
+      "copyAr": "نتمنى لكم النشاط، الصحة، والسعادة في اليوم الرياضي لدولة قطر!",
+      "copyEn": "Wishing you a happy, energetic, and healthy Qatar National Sports Day.",
+      "copyPrimary": "ar",
+      "url": "",
+      "image": "content_wall_assets/samples/qatari-diar-feb-s17-sports-day.jpg",
+      "images": [
+        "content_wall_assets/carousels/qatari-diar-feb-s17-sports-day/01-google-shape-319-p41.jpg",
+        "content_wall_assets/carousels/qatari-diar-feb-s17-sports-day/02-google-shape-320-p41.jpg"
+      ],
+      "tags": [
+        "Qatari Diar Egypt",
+        "Real estate / placemaking",
+        "Qatar National Sports Day observance",
+        "Arabic copy"
+      ],
+      "aspect": "square",
+      "featured": false,
+      "objectPosition": "50% 50%"
+    }
+  ]
+}
